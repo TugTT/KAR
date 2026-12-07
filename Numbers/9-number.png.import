@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://m8el8blb3rwo"
-path="res://.godot/imported/9-number.png-f4e1cd7ffa8bbea23e6638bea9743eec.ctex"
+path="res://.godot/imported/9-number.png-d6d09d55ba985b63dfa50d2a7ba498d1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://CarGame/Numbers/9-number.png"
-dest_files=["res://.godot/imported/9-number.png-f4e1cd7ffa8bbea23e6638bea9743eec.ctex"]
+source_file="res://KAR/Numbers/9-number.png"
+dest_files=["res://.godot/imported/9-number.png-d6d09d55ba985b63dfa50d2a7ba498d1.ctex"]
 
 [params]
 

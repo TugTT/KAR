@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dka4lmmsdknif"
-path="res://.godot/imported/4-number.png-531af5fe0933325538b03e97c698a873.ctex"
+path="res://.godot/imported/4-number.png-3fee703fdaaf0a86dc079118c5ff95c4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://CarGame/Numbers/4-number.png"
-dest_files=["res://.godot/imported/4-number.png-531af5fe0933325538b03e97c698a873.ctex"]
+source_file="res://KAR/Numbers/4-number.png"
+dest_files=["res://.godot/imported/4-number.png-3fee703fdaaf0a86dc079118c5ff95c4.ctex"]
 
 [params]
 
