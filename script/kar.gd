@@ -1,18 +1,15 @@
 extends CharacterBody2D
-@export var Lwidth :float=86
-@export var Speed :float =10
-var CLane :int =1
-func _ready():
-	position.x=240+(CLane-1)*Lwidth
-func _process(delta):
-	if Input.is_action_just_pressed("ui_left"):
-		CLane = max(0,CLane -1)
-	if Input.is_action_just_pressed("ui_right"):
-		CLane = max(2,CLane +1)
-	var x = 240 + (CLane - 1) * Lwidth
-	position.x = move_toward(
-		position.x,
-		x,
-		speed * 300 * delta
-	)
-	
+
+@export var movement_speed : float =500
+var character_direction :Vector2
+
+func _physics_process(delta):
+	character_direction.x = Input.get_axis("move_left","move_rigth")
+	character_direction.y = Input.get_axis("move_up","move_down")
+	character_direction =character_direction.normalized()
+	if character_direction:
+		velocity =character_direction * movement_speed
+	else:
+		velocity = velocity.move_toward(Vector2.ZERO,movement_speed)
+		
+	move_and_slide()
