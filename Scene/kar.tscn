@@ -7,15 +7,16 @@
 size = Vector2(69, 125)
 
 [node name="Kar" type="CharacterBody2D" unique_id=1667803025]
+position = Vector2(587, 548)
 motion_mode = 1
 script = ExtResource("1_m4edc")
 
-[node name="Collision" type="CollisionShape2D" parent="." unique_id=1199449436]
-position = Vector2(570.5, 552.5)
-shape = SubResource("RectangleShape2D_u0ya7")
-
 [node name="Sprite" type="Sprite2D" parent="." unique_id=1730343464]
 unique_name_in_owner = true
-position = Vector2(571, 546.00006)
+position = Vector2(6.1035156e-05, -6.1035156e-05)
 scale = Vector2(0.4375, 0.41796875)
 texture = ExtResource("2_cwntq")
+
+[node name="Collision" type="CollisionShape2D" parent="." unique_id=1199449436]
+position = Vector2(4, 3)
+shape = SubResource("RectangleShape2D_u0ya7")

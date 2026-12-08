@@ -1,3 +1,18 @@
 [gd_resource type="Theme" format=3 uid="uid://c67cennllafeh"]
 
+[ext_resource type="FontFile" uid="uid://ba2qa3p5nl6xu" path="res://KAR/assets/font/VCR_OSD_MONO_1.001.ttf" id="1_uqm7c"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p8lu4"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+
 [resource]
+default_font = ExtResource("1_uqm7c")
+default_font_size = 32
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_p8lu4")
+RichTextLabelTitle/base_type = &"RichTextLabel"
+RichTextLabelTitle/font_sizes/normal_font_size = 128
+VBoxContainer/constants/separation = 16

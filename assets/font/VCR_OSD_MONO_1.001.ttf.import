@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://ba2qa3p5nl6xu"
-path="res://.godot/imported/VCR_OSD_MONO_1.001.ttf-c4a06c215df5f38cd0aaa0f4be0df547.fontdata"
+path="res://.godot/imported/VCR_OSD_MONO_1.001.ttf-f0ea4dabb623222811460672cd4e1b56.fontdata"
 
 [deps]
 
-source_file="res://KAR/Art/VCR_OSD_MONO_1.001.ttf"
-dest_files=["res://.godot/imported/VCR_OSD_MONO_1.001.ttf-c4a06c215df5f38cd0aaa0f4be0df547.fontdata"]
+source_file="res://KAR/assets/font/VCR_OSD_MONO_1.001.ttf"
+dest_files=["res://.godot/imported/VCR_OSD_MONO_1.001.ttf-f0ea4dabb623222811460672cd4e1b56.fontdata"]
 
 [params]
 

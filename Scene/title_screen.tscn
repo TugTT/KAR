@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://gpi8kqj4x7o4"]
 
 [ext_resource type="PackedScene" uid="uid://dg7bqqero4dnm" path="res://KAR/Scene/play_button.tscn" id="1_654v7"]
+[ext_resource type="Theme" uid="uid://c67cennllafeh" path="res://KAR/resourse/menu_theme.tres" id="1_y83r4"]
+[ext_resource type="Script" uid="uid://bjlcabdjlq0eq" path="res://KAR/script/play_button.gd" id="3_ytnod"]
+[ext_resource type="Script" uid="uid://dcfbsgc1vb8e6" path="res://KAR/script/quit_button.gd" id="4_ic4ef"]
 
 [node name="TitleScreen" type="Control" unique_id=88186480]
 layout_mode = 3
@@ -9,6 +12,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("1_y83r4")
 
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=2128147108]
 layout_mode = 1
@@ -22,16 +26,26 @@ grow_vertical = 2
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
+alignment = 1
 
 [node name="Title" type="RichTextLabel" parent="PanelContainer/VBoxContainer" unique_id=8451869]
 layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+offset_transform_enabled = true
+theme_type_variation = &"RichTextLabelTitle"
 text = "KAR"
 fit_content = true
 autowrap_mode = 0
 
 [node name="PlayButton" parent="PanelContainer/VBoxContainer" unique_id=1869527803 instance=ExtResource("1_654v7")]
 layout_mode = 2
+script = ExtResource("3_ytnod")
 
 [node name="QuitButton" parent="PanelContainer/VBoxContainer" unique_id=1520142278 instance=ExtResource("1_654v7")]
 layout_mode = 2
 text = "Quit"
+script = ExtResource("4_ic4ef")
+
+[connection signal="pressed" from="PanelContainer/VBoxContainer/PlayButton" to="PanelContainer/VBoxContainer/PlayButton" method="_on_pressed"]
+[connection signal="pressed" from="PanelContainer/VBoxContainer/QuitButton" to="PanelContainer/VBoxContainer/QuitButton" method="_on_pressed"]

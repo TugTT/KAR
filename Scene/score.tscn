@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bvr6gii235hlh"]
+
+[ext_resource type="FontFile" uid="uid://ba2qa3p5nl6xu" path="res://KAR/assets/font/VCR_OSD_MONO_1.001.ttf" id="1_hdm5g"]
+[ext_resource type="Script" uid="uid://cdp4lm5l1o3fi" path="res://label.gd" id="2_1fvb8"]
+
+[node name="Score" type="Control" unique_id=1224735103]
+layout_mode = 3
+anchor_left = 0.02
+anchor_top = 0.04
+anchor_right = 0.07
+anchor_bottom = 0.05
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="." unique_id=247029559]
+layout_mode = 1
+offset_right = 113.0
+offset_bottom = 29.0
+theme_override_fonts/font = ExtResource("1_hdm5g")
+theme_override_font_sizes/font_size = 32
+text = "SCORE:"
+script = ExtResource("2_1fvb8")
