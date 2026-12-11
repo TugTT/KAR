@@ -1,21 +1,21 @@
 [gd_scene format=3 uid="uid://b4n3o5rv00li7"]
 
 [ext_resource type="Script" uid="uid://l4uj3cx7dfcf" path="res://KAR/script/kar.gd" id="1_m4edc"]
-[ext_resource type="Texture2D" uid="uid://cj6hifbl055n7" path="res://KAR/Art/kar.png" id="2_cwntq"]
+[ext_resource type="Texture2D" uid="uid://d3fvkk3ktykce" path="res://KAR/Art/Kar.png" id="2_m4edc"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_u0ya7"]
 size = Vector2(69, 125)
 
 [node name="Kar" type="CharacterBody2D" unique_id=1667803025]
-position = Vector2(587, 548)
+position = Vector2(318, 914)
 motion_mode = 1
 script = ExtResource("1_m4edc")
 
 [node name="Sprite" type="Sprite2D" parent="." unique_id=1730343464]
 unique_name_in_owner = true
-position = Vector2(6.1035156e-05, -6.1035156e-05)
-scale = Vector2(0.4375, 0.41796875)
-texture = ExtResource("2_cwntq")
+position = Vector2(4.9999747, 3.4999962)
+scale = Vector2(3.6875021, 3.96875)
+texture = ExtResource("2_m4edc")
 
 [node name="Collision" type="CollisionShape2D" parent="." unique_id=1199449436]
 position = Vector2(4, 3)

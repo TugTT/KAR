@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://c1gtp4kxv6yp0"]
+
+[ext_resource type="Texture2D" uid="uid://bvor4cm7vryuh" path="res://KAR/Art/Big Road.png" id="1_w8suh"]
+
+[node name="Road" type="Area2D" unique_id=694613760]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2047103554]
+position = Vector2(361, 707)
+scale = Vector2(1, -1.035349)
+texture = ExtResource("1_w8suh")
+offset = Vector2(0, 720)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1355303712]

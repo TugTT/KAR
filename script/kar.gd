@@ -1,6 +1,6 @@
 extends CharacterBody2D
 @onready var screen_size = get_viewport_rect().size
-@export var movement_speed: float = 500.0
+@export var movement_speed: float = 450.0
 var character_direction: Vector2
 
 func _physics_process(delta):

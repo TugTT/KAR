@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://d27kuww7kshxs"]
+
+[ext_resource type="PackedScene" uid="uid://bvr6gii235hlh" path="res://KAR/Scene/score.tscn" id="1_67cxj"]
+[ext_resource type="PackedScene" uid="uid://b4n3o5rv00li7" path="res://KAR/Scene/kar.tscn" id="2_orrx4"]
+
+[node name="Main" type="Node2D" unique_id=157243276]
+
+[node name="Score" parent="." unique_id=1224735103 instance=ExtResource("1_67cxj")]
+offset_left = 36.0
+offset_top = 31.0
+offset_right = 76.0
+offset_bottom = 71.0
+
+[node name="Kar" parent="." unique_id=1667803025 instance=ExtResource("2_orrx4")]
+position = Vector2(261, 626)

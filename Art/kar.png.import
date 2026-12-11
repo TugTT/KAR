@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cj6hifbl055n7"
-path="res://.godot/imported/kar.png-399e3d58b3882ea69efa9157fcd41c3e.ctex"
+uid="uid://d3fvkk3ktykce"
+path="res://.godot/imported/Kar.png-7df7bdcad6b159393126888e0a5c74c7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://KAR/Art/kar.png"
-dest_files=["res://.godot/imported/kar.png-399e3d58b3882ea69efa9157fcd41c3e.ctex"]
+source_file="res://KAR/Art/Kar.png"
+dest_files=["res://.godot/imported/Kar.png-7df7bdcad6b159393126888e0a5c74c7.ctex"]
 
 [params]
 
