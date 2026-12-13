@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cfgbe18mdlaou"]
+
+[ext_resource type="Script" uid="uid://cwlqrlvego2j3" path="res://KAR/script/alien.gd" id="1_be6fb"]
+[ext_resource type="Texture2D" uid="uid://b2htrm1uqxlgo" path="res://KAR/Art/UFO_MS.png" id="1_vp6wa"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_53wvu"]
+radius = 14.0
+height = 38.0
+
+[node name="Alien" type="Area2D" unique_id=1967678513]
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("1_be6fb")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1025815293]
+position = Vector2(3.0517578e-05, -0.9999924)
+scale = Vector2(0.24418606, 0.21244134)
+texture = ExtResource("1_vp6wa")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1642171638]
+position = Vector2(1, 3.9999998)
+scale = Vector2(2.72, 0.719999)
+shape = SubResource("CapsuleShape2D_53wvu")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1839697220]
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

@@ -2,12 +2,16 @@
 
 [ext_resource type="Texture2D" uid="uid://bvor4cm7vryuh" path="res://KAR/Art/Big Road.png" id="1_w8suh"]
 
-[node name="Road" type="Area2D" unique_id=694613760]
+[node name="Road" type="Node2D" unique_id=874262174]
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2047103554]
-position = Vector2(361, 707)
-scale = Vector2(1, -1.035349)
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=633796896]
+scroll_scale = Vector2(1, 2)
+repeat_size = Vector2(0, 1040)
+autoscroll = Vector2(0, 500)
+repeat_times = 1000
+
+[node name="Road" type="Sprite2D" parent="Parallax2D" unique_id=1366733809]
+position = Vector2(270, 479)
+scale = Vector2(0.7480607, -0.65986675)
 texture = ExtResource("1_w8suh")
 offset = Vector2(0, 720)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1355303712]

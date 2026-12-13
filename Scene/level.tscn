@@ -1,9 +1,16 @@
 [gd_scene format=3 uid="uid://d27kuww7kshxs"]
 
 [ext_resource type="PackedScene" uid="uid://bvr6gii235hlh" path="res://KAR/Scene/score.tscn" id="1_67cxj"]
+[ext_resource type="Script" uid="uid://wricw81mfe37" path="res://KAR/script/level.gd" id="1_rhjx7"]
 [ext_resource type="PackedScene" uid="uid://b4n3o5rv00li7" path="res://KAR/Scene/kar.tscn" id="2_orrx4"]
+[ext_resource type="PackedScene" uid="uid://c1gtp4kxv6yp0" path="res://KAR/Scene/Road.tscn" id="3_orrx4"]
+[ext_resource type="PackedScene" uid="uid://bpbbv5j6tvjgy" path="res://KAR/Scene/grass.tscn" id="5_2vrrj"]
+[ext_resource type="PackedScene" uid="uid://cfgbe18mdlaou" path="res://KAR/Scene/alien.tscn" id="5_rhjx7"]
 
 [node name="Main" type="Node2D" unique_id=157243276]
+script = ExtResource("1_rhjx7")
+
+[node name="Road" parent="." unique_id=874262174 instance=ExtResource("3_orrx4")]
 
 [node name="Score" parent="." unique_id=1224735103 instance=ExtResource("1_67cxj")]
 offset_left = 36.0
@@ -11,5 +18,38 @@ offset_top = 31.0
 offset_right = 76.0
 offset_bottom = 71.0
 
-[node name="Kar" parent="." unique_id=1667803025 instance=ExtResource("2_orrx4")]
+[node name="Timer" type="Node" parent="." unique_id=101330929]
+
+[node name="alienTimer" type="Timer" parent="Timer" unique_id=1526995067]
+wait_time = 2.0
+autostart = true
+
+[node name="Objects" type="Node2D" parent="." unique_id=817849762]
+
+[node name="Kar" parent="Objects" unique_id=1667803025 instance=ExtResource("2_orrx4")]
 position = Vector2(261, 626)
+
+[node name="Alien" parent="Objects" unique_id=1085013873 instance=ExtResource("5_rhjx7")]
+position = Vector2(268, -42)
+
+[node name="grass" parent="Objects" unique_id=163387979 instance=ExtResource("5_2vrrj")]
+position = Vector2(72, 347.99994)
+scale = Vector2(0.80000025, 1.48)
+
+[node name="grass2" parent="Objects" unique_id=1068114000 instance=ExtResource("5_2vrrj")]
+position = Vector2(469.99997, 364)
+scale = Vector2(0.7736684, 1.544069)
+
+[node name="AlienStartPositions" type="Node2D" parent="." unique_id=1677229692]
+position = Vector2(261, 626)
+
+[node name="LeftLane" type="Marker2D" parent="AlienStartPositions" unique_id=550063901]
+position = Vector2(-47, -566)
+
+[node name="RigthLane" type="Marker2D" parent="AlienStartPositions" unique_id=2072047332]
+position = Vector2(95, -583)
+
+[node name="MiddleLane" type="Marker2D" parent="AlienStartPositions" unique_id=540919770]
+position = Vector2(29, -448)
+
+[connection signal="timeout" from="Timer/alienTimer" to="." method="_on_alien_timer_timeout"]

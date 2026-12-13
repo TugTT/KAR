@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bpbbv5j6tvjgy"]
+
+[ext_resource type="Script" uid="uid://jigpvm4jawdh" path="res://static_body_2d.gd" id="1_xlc4i"]
+[ext_resource type="Texture2D" uid="uid://drd405v3iooh8" path="res://KAR/Art/Zombie_MS.png" id="2_1rlke"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u0ya7"]
+size = Vector2(174, 508)
+
+[node name="grass" type="StaticBody2D" unique_id=163387979]
+collision_layer = 8
+collision_mask = 0
+script = ExtResource("1_xlc4i")
+
+[node name="grass" type="Sprite2D" parent="." unique_id=1563175283]
+texture = ExtResource("2_1rlke")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1865439322]
+shape = SubResource("RectangleShape2D_u0ya7")
