@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cfgbe18mdlaou"]
 
 [ext_resource type="Script" uid="uid://cwlqrlvego2j3" path="res://KAR/script/alien.gd" id="1_be6fb"]
-[ext_resource type="Texture2D" uid="uid://b2htrm1uqxlgo" path="res://KAR/Art/UFO_MS.png" id="1_vp6wa"]
+[ext_resource type="Texture2D" uid="uid://d4jpfae8dwtr6" path="res://KAR/Art/UFO.png" id="2_be6fb"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_53wvu"]
 radius = 14.0
@@ -13,9 +13,9 @@ collision_mask = 2
 script = ExtResource("1_be6fb")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1025815293]
-position = Vector2(3.0517578e-05, -0.9999924)
-scale = Vector2(0.24418606, 0.21244134)
-texture = ExtResource("1_vp6wa")
+position = Vector2(2, 32)
+scale = Vector2(2.1015625, 1.7890624)
+texture = ExtResource("2_be6fb")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1642171638]
 position = Vector2(1, 3.9999998)

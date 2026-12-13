@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://c4rkkefngvnc5"]
+
+[ext_resource type="Script" uid="uid://cwlqrlvego2j3" path="res://KAR/script/alien.gd" id="1_isnwy"]
+[ext_resource type="Texture2D" uid="uid://02wy617h6eo2" path="res://KAR/Art/zombie.png" id="2_p8hua"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_53wvu"]
+size = Vector2(12.867647, 150.00021)
+
+[node name="Zombie" type="Area2D" unique_id=1967678513]
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("1_isnwy")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1025815293]
+position = Vector2(2, 32)
+scale = Vector2(2.1015625, 1.7890624)
+texture = ExtResource("2_p8hua")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1642171638]
+position = Vector2(-1, 45.000004)
+scale = Vector2(2.72, 0.719999)
+shape = SubResource("RectangleShape2D_53wvu")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1839697220]
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

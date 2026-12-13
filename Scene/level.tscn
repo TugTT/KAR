@@ -12,17 +12,13 @@ script = ExtResource("1_rhjx7")
 
 [node name="Road" parent="." unique_id=874262174 instance=ExtResource("3_orrx4")]
 
-[node name="Score" parent="." unique_id=1224735103 instance=ExtResource("1_67cxj")]
-offset_left = 36.0
-offset_top = 31.0
-offset_right = 76.0
-offset_bottom = 71.0
-
 [node name="Timer" type="Node" parent="." unique_id=101330929]
 
 [node name="alienTimer" type="Timer" parent="Timer" unique_id=1526995067]
-wait_time = 2.0
+wait_time = 3.0
 autostart = true
+
+[node name="ZombieTimer" type="Timer" parent="Timer" unique_id=2020156073]
 
 [node name="Objects" type="Node2D" parent="." unique_id=817849762]
 
@@ -44,12 +40,20 @@ scale = Vector2(0.7736684, 1.544069)
 position = Vector2(261, 626)
 
 [node name="LeftLane" type="Marker2D" parent="AlienStartPositions" unique_id=550063901]
-position = Vector2(-47, -566)
+position = Vector2(-77, -671)
 
 [node name="RigthLane" type="Marker2D" parent="AlienStartPositions" unique_id=2072047332]
-position = Vector2(95, -583)
+position = Vector2(97, -665)
 
 [node name="MiddleLane" type="Marker2D" parent="AlienStartPositions" unique_id=540919770]
-position = Vector2(29, -448)
+position = Vector2(9, -671)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1378761079]
+
+[node name="Score" parent="CanvasLayer" unique_id=1224735103 instance=ExtResource("1_67cxj")]
+offset_left = -234.0
+offset_top = 31.0
+offset_right = -194.0
+offset_bottom = 71.0
 
 [connection signal="timeout" from="Timer/alienTimer" to="." method="_on_alien_timer_timeout"]
