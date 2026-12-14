@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://faseku7n7cjk"]
+
+[ext_resource type="FontFile" uid="uid://ba2qa3p5nl6xu" path="res://KAR/assets/font/VCR_OSD_MONO_1.001.ttf" id="1_iugbh"]
+[ext_resource type="PackedScene" uid="uid://dg7bqqero4dnm" path="res://KAR/Scene/play_button.tscn" id="2_8nqmd"]
+[ext_resource type="Script" uid="uid://ch10pemh1a48h" path="res://KAR/Scene/end_screen.gd" id="2_r65kc"]
+[ext_resource type="Script" uid="uid://bjlcabdjlq0eq" path="res://KAR/script/play_button.gd" id="3_r65kc"]
+[ext_resource type="Script" uid="uid://dcfbsgc1vb8e6" path="res://KAR/script/quit_button.gd" id="4_fhq55"]
+
+[sub_resource type="Theme" id="Theme_u0ya7"]
+default_font = ExtResource("1_iugbh")
+default_font_size = 32
+
+[sub_resource type="Theme" id="Theme_53wvu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p8lu4"]
+bg_color = Color(0.015553728, 0.019922283, 0.008366111, 1)
+
+[node name="End_screen" type="Control" unique_id=387737083]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_u0ya7")
+script = ExtResource("2_r65kc")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=659056479]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_53wvu")
+theme_override_styles/panel = SubResource("StyleBoxFlat_p8lu4")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=335718736]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+alignment = 1
+
+[node name="PlayButton" parent="PanelContainer/VBoxContainer" unique_id=1869527803 instance=ExtResource("2_8nqmd")]
+layout_mode = 2
+text = " Again "
+script = ExtResource("3_r65kc")
+
+[node name="QuitButton" parent="PanelContainer/VBoxContainer" unique_id=318904716 instance=ExtResource("2_8nqmd")]
+layout_mode = 2
+text = "Quit"
+script = ExtResource("4_fhq55")
+
+[node name="Game over" type="Label" parent="." unique_id=1089351569]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -3.0
+offset_top = -256.0
+offset_right = 335.0
+offset_bottom = -199.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 64
+text = "GAME OVER"
+
+[connection signal="pressed" from="PanelContainer/VBoxContainer/PlayButton" to="PanelContainer/VBoxContainer/PlayButton" method="_on_pressed"]
+[connection signal="pressed" from="PanelContainer/VBoxContainer/QuitButton" to="PanelContainer/VBoxContainer/QuitButton" method="_on_pressed"]

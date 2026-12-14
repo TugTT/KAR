@@ -1,6 +1,6 @@
 extends Area2D
 var direction = Vector2.DOWN
-var speed = 60
+var speed = 100
 func _process(delta: float) -> void:
 	position += direction * speed * delta
 

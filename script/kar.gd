@@ -6,6 +6,7 @@ var character_direction: Vector2
 
 func _physics_process(delta):
 	character_direction.x = Input.get_axis("move_left", "move_rigth")
+	character_direction.y = Input.get_axis("move_up", "move_down")
 	character_direction = character_direction.normalized()
 	if character_direction:
 		velocity = character_direction * movement_speed
